@@ -7,4 +7,5 @@ Las estructuras naturales son aquellas que se han formado sin intervención del 
 * El caparazón de un caracol.
 * Una célula.
 
-# Colocar foto
+#![](https://purificaciondelosrios.files.wordpress.com/2015/08/arco.jpg)
+
