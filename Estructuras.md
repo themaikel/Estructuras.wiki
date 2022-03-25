@@ -1,5 +1,5 @@
-### **Estructuras**
-Definición:
+
+# Definición:
 Todos los cuerpos poseen algún tipo
 de estructura. Las estructuras se
 encuentran en la naturaleza y comprenden
